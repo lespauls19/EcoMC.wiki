@@ -115,9 +115,25 @@ Then, craft the Holographic Projector like this:
 
 
 
-# Forges
+# Molecular Forges
+Molecular Forges can be used to repair weapons, tools, and armor. To use it, you will first need to craft Forge Alloy Filament:
+
+![image](https://github.com/lespauls19/EcoMC/assets/1322056/46f9a9e0-62de-4970-b24e-8904a665f615)
+
+This recipe is shapeless. Some players may be willing to sell you filament, saving you a step.
+
+Then, you'll need to put the filament and the items to be repaired into the forge, like this:
+
+![image](https://github.com/lespauls19/EcoMC/assets/1322056/71d32bc4-69cb-405e-8339-535ad0aac0f6)
+
+The forge can hold up to 256 filament and up to 5 repairable items. It will process all items at once. When you are ready to start the forge, click the Red Concrete to turn the forge on. Then, when you're ready to remove your equipment, click the Green Concrete to turn off the machine.
+
+Molecular Forges can be obtained from an EcoTech case at odds of 1/200, or purchased from the lower level of `/warp shop` for $1,750,000.
 
 # Mob Disruptors
+Mob Disruptors are small, handheld devices that disrupt mob's brains, turning them against one another and preventing them from attacking you. They work in a cube with a side length of 41 blocks centered on the player. Using the disruptor consumes 5% of its charge. A Disruptor may be recharged by holding the disruptor with an Energy Cell in your inventory, then using the command `/tech recharge`.
+
+Mob Disruptors can be obtained from an EcoTech case at odds of 1/50, or purchased from the lower level of `/warp shop` for $549,999.99.
 
 # Boosted Beacons
 Boosted Beacons are currently in development. Check back soon!
