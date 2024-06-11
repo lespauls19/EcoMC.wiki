@@ -2,14 +2,14 @@
 Detectors are small, hand-held devices that allow the user to find ores or chests nearby. The range of the detector can vary, but is typically 25 blocks. Using a detector will decrease its charge level by 2%. A detector can be recharged by holding the detector with an Energy Cell in your inventory, then using the command `/tech recharge`.
 
 The following detectors can be obtained from an EcoTech case:
- - Redstone Ore Detector [Range:25 Blocks] (1/6.6 odds)
- - Iron Ore Detector [Range:25 Blocks] (1/6.6 odds)
- - Gold Ore Detector [Range:25 Blocks] (1/6.6 odds)
- - Lapis Ore Detector [Range:25 Blocks] (1/33 odds)
- - Emerald Ore Detector [Range:25 Blocks] (1/200 odds)
- - Diamond Ore Detector [Range:25 Blocks] (1/200 odds)
- - Chest Detector [Range:75 Blocks] (1/200 odds)
- - Spawner Detector [Range:75 Blocks] (1/2002 odds)
+ - Redstone Ore Detector [25 Block Range] (1/6.6 odds)
+ - Iron Ore Detector [25 Block Range] (1/6.6 odds)
+ - Gold Ore Detector [25 Block Range] (1/6.6 odds)
+ - Lapis Ore Detector [25 Block Range] (1/33 odds)
+ - Emerald Ore Detector [25 Block Range] (1/200 odds)
+ - Diamond Ore Detector [25 Block Range] (1/200 odds)
+ - Chest Detector [75 Block Range] (1/200 odds)
+ - Spawner Detector [75 Block Range] (1/2002 odds)
 
 The following detectors can be purchased in the lower level of `/warp shop`:
  - Gold Ore Detector ($40,000)
