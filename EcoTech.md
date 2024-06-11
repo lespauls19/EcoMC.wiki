@@ -20,6 +20,8 @@ Energy Cells are custom items used to recharge some handheld tech items. They ca
 
 ![image](https://github.com/lespauls19/EcoMC/assets/1322056/4c014fbc-b728-4914-9689-5c7de283ecfe)
 
+This recipe is shapeless.
+
 # Extractors
 Extractors are placeable machines that use Fuel Rods to convert one material to another. To interact with the machine, right-click it to "select" it. Once it is selected, you can use the following commands:
  - `/tech extractor info`: Displays important information about the selected extractor, such as extractor type and inventory.
@@ -36,6 +38,11 @@ Here are some hints for using extractors:
  - Once an extractor is selected, it stays selected across all distance and all dimensions, until you select another extractor or the server restarts.
 
 # Fuel Rods
+Fuel Rods are custom items used to fuel some EcoTech machines. They can be crafted with the following recipe:
+
+![image](https://github.com/lespauls19/EcoMC/assets/1322056/498b2175-cb6d-43ac-9423-5d76788e11cd)
+
+This recipe is shapeless.
 
 # Projectors
 
