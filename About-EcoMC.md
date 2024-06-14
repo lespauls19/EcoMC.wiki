@@ -1,4 +1,5 @@
 On EcoMC, we offer a unique engaging one of a kind modern economy Towny/Survival experience with plugins and features you will find nowhere else alongside a friendly community and professional staff team. 
+
 **Economy**
 The foundation of our inflation combatting economy revolves around several complimentary economic features, the 1st of which is our DynamicShop plugin which integrates dynamic supply/demand based pricing and limited stock into the basic material server shops. 
 
