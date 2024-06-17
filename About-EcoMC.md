@@ -3,18 +3,29 @@ Welcome to EcoMC! We offer a unique engaging one of a kind modern economy Towny/
 # Basic Commands
 
 {} - Optional
+
 <> - Required
 
 **Teleportation Commands**
+
 `/sethome {name}` - Sets a home location you can return to using `/home` or `/home <name>' if you have multiple homes.
+
 `/home {name}` - Teleports you to your home.
+
 `/homes` - Lists your home(s).
+
 `/warps` - Lists all server Warps.
+
 `/warp <name>` - Teleports you to the specified warp.
+
 `/warps` - Lists all server Warps.
+
 `/tpa <player>` - Requests to teleport to another player.
+
 `/tpahere <player>` - Requests another player to teleport to you.
+
 `/t spawn {town name}` - Teleport to your town or another town.
+
 `/n spawn {nation name}` - Teleport to your nation spawn or another nation spawn.
 
 # Economy
