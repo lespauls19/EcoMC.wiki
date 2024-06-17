@@ -6,6 +6,10 @@ Welcome to EcoMC! We offer a unique engaging one of a kind modern economy Towny/
 
 <> - Required
 
+**General Commands**
+
+
+
 **Teleportation Commands**
 
 `/sethome {name}` - Sets a home location you can return to using `/home` or `/home <name>' if you have multiple homes.
@@ -27,6 +31,7 @@ Welcome to EcoMC! We offer a unique engaging one of a kind modern economy Towny/
 `/t spawn {town name}` - Teleport to your town or another town.
 
 `/n spawn {nation name}` - Teleport to your nation spawn or another nation spawn.
+
 
 # Economy
 
