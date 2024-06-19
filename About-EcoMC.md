@@ -43,13 +43,21 @@ _NOTE: All worlds have a 6,000x6,000 world border._
 **Towny** world is the world where grief protected building is facilitated through the Towny plugin. Towny divides the world into 24x24 plots which start out as wilderness where building is disabled and PvP is enabled, but can be claimed by Towns. Town plots can be configured by town staff and sold to town residents. Town costs are as follows:
 
 `Town Creation Cost: $25,000`
+
 `Nation Creation Cost: $200,000`
+
 `Reclaim Ruined Town Cost: $30,000`
+
 `Town Upkeep: ($200*plots in town)*town upkeep modifier per day`
+
 `Nation Upkeep: ($125 * (plots in nation + towns in nation)*nation upkeep modifier) per day`
+
 `Town Merge Base Cost: $10,000`
+
 `Town Merge Cost Per Plot: $5,000`
+
 `Town Plot Claim Cost: $2,000 base cost + 5% per plot already claimed (capped at $10,000 max cost per plot).`
+
 
 # Economy
 
