@@ -32,6 +32,15 @@ Welcome to EcoMC! We offer a unique engaging one of a kind modern economy Towny/
 
 `/n spawn {nation name}` - Teleport to your nation spawn or another nation spawn.
 
+# Worlds
+
+_NOTE: All worlds have 6,000x6,000 world border._
+
+**Wild** world is the primary free resource gathering world where PvP and Griefing are allowed (but not encouraged xD). Ores are generated at a reduced rate in Wild world. Wild world resets every 1-2 months so it's not advisable for anything more then temporary building. `/warp wild`
+
+**Premium Wild** world is a more difficult expensive variation of Wild world. Premium Wild is pay-to-access with a cost of 25k for a 1 hour access pass and 2k cost per random teleport. Ores are generated at a significantly increased rate in Premium Wild. Difficultly is set to hard. Use of `/sethome` and `/fly` are disabled. `/warp premiumwild`
+
+**Towny** world is the world where grief protected building is facilitated through the Towny plugin. Towny divides the world into 24x24 plots which start out as wilderness where building is disabled and PvP is enabled, but can be claimed by a Town. 
 
 # Economy
 
