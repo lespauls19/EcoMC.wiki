@@ -34,7 +34,7 @@ Welcome to EcoMC! We offer a unique engaging one of a kind modern economy Towny/
 
 # Worlds
 
-_NOTE: All worlds have 6,000x6,000 world border._
+_NOTE: All worlds have a 6,000x6,000 world border._
 
 **Wild** world is the primary free resource gathering world where PvP and Griefing are allowed (but not encouraged xD). Ores are generated at a reduced rate in Wild world. Wild world resets every 1-2 months so it's not advisable for anything more then temporary building. `/warp wild`
 
