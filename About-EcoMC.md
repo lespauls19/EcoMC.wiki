@@ -48,9 +48,9 @@ _NOTE: All worlds have a 6,000x6,000 world border._
 
 `Reclaim Ruined Town Cost: $30,000`
 
-`Town Upkeep: ($200*plots in town)*town upkeep modifier per day`
+`Town Daily Upkeep: ($200*plots in town)*town upkeep modifier per day` _(upkeep modifier is either +5%, +10%, or +15% based on your town level)_
 
-`Nation Upkeep: ($125 * (plots in nation + towns in nation)*nation upkeep modifier) per day`
+`Nation Daily Upkeep: ($125 * (plots in nation + towns in nation)*nation upkeep modifier) per day` _(upkeep modifier is either +5%, +10%, or +15% based on your Nation level)_
 
 `Town Merge Base Cost: $10,000`
 
