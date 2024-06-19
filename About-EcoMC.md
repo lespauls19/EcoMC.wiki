@@ -40,7 +40,16 @@ _NOTE: All worlds have a 6,000x6,000 world border._
 
 **Premium Wild** world is a more difficult expensive variation of Wild world. Premium Wild is pay-to-access with a cost of 25k for a 1 hour access pass and 2k cost per random teleport. Ores are generated at a significantly increased rate in Premium Wild. Difficultly is set to hard. Use of `/sethome` and `/fly` are disabled. `/warp premiumwild`
 
-**Towny** world is the world where grief protected building is facilitated through the Towny plugin. Towny divides the world into 24x24 plots which start out as wilderness where building is disabled and PvP is enabled, but can be claimed by a Town. 
+**Towny** world is the world where grief protected building is facilitated through the Towny plugin. Towny divides the world into 24x24 plots which start out as wilderness where building is disabled and PvP is enabled, but can be claimed by Towns. Town plots can be configured by town staff and sold to town residents. Town costs are as follows:
+
+`Town Creation Cost: $25,000`
+`Nation Creation Cost: $200,000`
+`Reclaim Ruined Town Cost: $30,000`
+`Town Upkeep: ($200*plots in town)*town upkeep modifier per day`
+`Nation Upkeep: ($125 * (plots in nation + towns in nation)*nation upkeep modifier) per day`
+`Town Merge Base Cost: $10,000`
+`Town Merge Cost Per Plot: $5,000`
+`Town Plot Claim Cost: $2,000 base cost + 5% per plot already claimed (capped at $10,000 max cost per plot).`
 
 # Economy
 
