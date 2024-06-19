@@ -12,7 +12,7 @@ Welcome to EcoMC! We offer a unique engaging one of a kind modern economy Towny/
 
 **Teleportation Commands**
 
-`/sethome {name}` - Sets a home location you can return to using `/home` or `/home <name>' if you have multiple homes.
+`/sethome {name}` - Sets a home location you can return to using `/home` or `/home <name>` if you have multiple homes.
 
 `/home {name}` - Teleports you to your home.
 
