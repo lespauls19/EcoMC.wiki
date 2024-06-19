@@ -58,6 +58,9 @@ _NOTE: All worlds have a 6,000x6,000 world border._
 
 `Town Plot Claim Cost: $2,000 base cost + 5% per plot already claimed (capped at $10,000 max cost per plot).`
 
+**The Nether** world is configured and accessible as normal with the exception of `/fly` being disabled.
+
+**The End** world is also configured and accessible as normal with the exception of `/fly` being disabled.
 
 # Economy
 
