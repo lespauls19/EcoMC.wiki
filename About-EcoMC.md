@@ -40,7 +40,7 @@ _NOTE: All worlds have a 6,000x6,000 world border._
 
 **Premium Wild** world is a more difficult expensive variation of Wild world. Premium Wild is pay-to-access with a cost of 25k for a 1 hour access pass and 2k cost per random teleport. Ores are generated at a significantly increased rate in Premium Wild. Difficultly is set to hard. Use of `/sethome` and `/fly` are disabled. `/warp premiumwild`
 
-**Towny** world is the world where grief protected building is facilitated through the Towny plugin. Towny divides the world into 24x24 plots which start out as wilderness where building is disabled and PvP is enabled, but can be claimed by Towns. Town plots can be configured by town staff and sold to town residents. Town costs are as follows:
+**Towny** world is the world where grief protected building is facilitated through the Towny plugin. Towny divides the world into 24x24 plots which start out as wilderness where building is disabled and PvP is enabled, but can be claimed by Towns. Town plots can be configured by town staff and sold to town residents. Travel to Towny world using `/warp towny`. Town costs are as follows:
 
 `Town Creation Cost: $25,000`
 
@@ -74,12 +74,16 @@ The DynamicShop server shops are limited to basic ores/valuables to establish a 
 
 **Bazaar**
 
-To compliment and diversify the economic effects of DynamicShop, we use custom villagers at our Bazaar with custom trades that serve 2 main purposes, easier access to some items via expensive emerald trades, and more importantly creating locked ratios between several different basic material values. 
+To complement and diversify the economic effects of DynamicShop, we use custom villagers at our Bazaar with custom trades that serve 2 main purposes, easier access to some items via expensive emerald trades, and more importantly, creating locked ratios between several different basic material values. 
 
 **Jobs and Quests**
 
-Alongside /warp shop and /warp bazaar we use the Jobs plugin with Jobs Quests to integrate a modern RP element to our economy. Base Jobs income is very minimal, however Jobs Quests are an excellent way to earn both server currency as well as EcoCredits on a daily basis.
+Alongside /warp shop and /warp bazaar we use the Jobs plugin with Jobs Quests to integrate a modern RP element to our economy. Base Jobs income is very minimal, however Jobs Quests are an excellent way to earn both server currency as well as EcoCredits every day.
 
 **Chest Shops and Pwarps**
 
-To fuel the player to player economy we use Chest Shops in conjunction with Player Warps to give players the ability to create their own shops and make them publicly accessible.
+To fuel the player-to-player economy we use Chest Shops in conjunction with Player Warps to give players the ability to create their own shops and make them publicly accessible.
+
+# McMMo
+
+McMMo is an extensive skills and leveling RP plugin that mechanically enhances the quality of and diversifies gameplay. We use McMMo's classic leveling system which means all skills are capped at level 1,000. use `/<skill name>` to view info about a specific skill. For more info about different skills check out the McMMo [Wiki](https://wiki.mcmmo.org/). _NOTE: Skills and leveling progressions may not be configured the same as default McMMo_
