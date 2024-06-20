@@ -90,4 +90,4 @@ McMMo is an extensive skills and leveling RP plugin that mechanically enhances t
 
 # Rules
 
-The full list of EcoMC rules can be found 
+The full list of EcoMC rules can be found [here](https://github.com/lespauls19/EcoMC/wiki/Rules)
