@@ -86,7 +86,9 @@ To fuel the player-to-player economy we use Chest Shops in conjunction with Play
 
 # McMMo
 
-McMMo is an extensive skills and leveling RP plugin that mechanically enhances the quality of and diversifies gameplay. We use McMMo's classic leveling system which means all skills are capped at level 1,000. use `/<skill name>` to view info about a specific skill. For more info about different skills check out the McMMo [Wiki](https://wiki.mcmmo.org/). _NOTE: Skills and leveling progressions may not be configured the same as default McMMo_
+McMMo is an extensive skills and leveling RP plugin that mechanically enhances the quality of and diversifies gameplay. We use McMMo's classic leveling system which means all skills are capped at level 1,000. use `/<skill name>` to view info about a specific skill. For more info about different skills check out the McMMo [Wiki](https://wiki.mcmmo.org/). 
+
+_NOTE: Skills and leveling progressions may not be configured the same as default McMMo_
 
 # Rules
 
