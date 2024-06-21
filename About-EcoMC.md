@@ -103,7 +103,12 @@ On EcoMC one of the primary methods of acquiring rare or OP items is from the im
 
 # EcoCredits/Donor System
 
-On EcoMC, we have a unique donor reward system that revolves around  
+On EcoMC, we have a unique, non-P2W donor reward system that focuses on giving non-donors the means to access any perks that someone could access from donating. This system is centered around EcoCredits, our in-game donor credit currency. EcoCredits have a 1:1 ratio to USD. EcoCredits can be acquired via donation to the server on our [store](https://ecomc.craftingstore.net/category/430640). EcoCredits can also be acquired in several different ways without server donation such as:
+* Daily voting rewards.
+* Monthly top voter event.
+* Monthly top donor event.
+* The Looter Case.
+* `/warp freecredit`.
 
 # EcoFAQ
 
