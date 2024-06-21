@@ -107,6 +107,8 @@ On EcoMC one of the primary methods of acquiring rare or OP items is from the im
 
 # EcoTech
 
+[link](https://github.com/lespauls19/EcoMC/wiki/EcoTech)
+
 # Scrolls
 
 # EcoSlots
