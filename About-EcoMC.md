@@ -126,7 +126,9 @@ EcoFAQ is our easy-to-use information utility plugin that functions like a chat 
 
 # EcoTech
 
-[link](https://github.com/lespauls19/EcoMC/wiki/EcoTech)
+If you're a fan of the Tekkit mod, then you'll love our spigot-based plugin variation of Tekkit called EcoTech. EcoTech adds new and exciting machines and gadgets to the game such as [Detectors](https://github.com/lespauls19/EcoMC/wiki/EcoTech#detectors), [Extractors](https://github.com/lespauls19/EcoMC/wiki/EcoTech#extractors), [Projectors](https://github.com/lespauls19/EcoMC/wiki/EcoTech#holographic-projectors), [Molecular Forges](https://github.com/lespauls19/EcoMC/wiki/EcoTech#molecular-forges), [Monster Disruptors](https://github.com/lespauls19/EcoMC/wiki/EcoTech#monster-disruptors), And much more to come!
+
+For details on Ecotech machines and gadgets go to the [EcoTech Page](https://github.com/lespauls19/EcoMC/wiki/EcoTech)
 
 # Scrolls
 
