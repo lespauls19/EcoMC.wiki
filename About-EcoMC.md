@@ -104,3 +104,23 @@ On EcoMC one of the primary methods of acquiring rare or OP items is from the im
 # EcoCredits/Donor System
 
 # EcoFAQ
+
+# EcoTech
+
+# Scrolls
+
+# EcoSlots
+
+# Pickup Filter
+
+# Player Warps
+
+# Key Drop
+
+# EcoTreasure
+
+# EcoMath
+
+# EcoEffects
+
+# XP Bottling
