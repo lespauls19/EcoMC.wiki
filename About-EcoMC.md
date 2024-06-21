@@ -1,4 +1,4 @@
-Welcome to EcoMC! We offer a unique engaging one of a kind modern economy Towny/Survival experience with plugins and features you will find nowhere else alongside a friendly community and professional staff team. 
+Welcome to EcoMC! We offer a unique engaging one-of-a-kind modern economy Towny/Survival experience with plugins and features you will find nowhere else alongside a friendly community and professional staff team. 
 
 # Basic Commands
 
