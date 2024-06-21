@@ -110,6 +110,16 @@ On EcoMC, we have a unique, non-P2W donor reward system that focuses on giving n
 * The Looter Case.
 * `/warp freecredit`
 
+EcoCredits can be spent to buy donor ranks or special perks at `/warp ecstore`, or paid/gifted/traded between other players like normal in-game currency.
+
+EcoCredit Commands:
+
+`/ecocredits get` - Displays your EcoCredit balance.
+
+`/ecocredits get <player>` - Displays another player's EcoCredit balance.
+
+`/ecocredits give <player> <amount>` - Gives another player EcoCredits.  
+
 # EcoFAQ
 
 # EcoTech
