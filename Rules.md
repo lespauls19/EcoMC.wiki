@@ -5,7 +5,8 @@ Any behavior that does not fall under any of the main rules that is deemed inapp
 **Swearing/Language** - This includes all types of swearing and use of inappropriate language, which includes but is not limited to innuendos, asterisks (i.e. *) and swear words in foreign languages. If language contains sexual content, drug-related or other severe hate-related content (including but not limited to racial, religious, sexual orientation, etc) there will be up to a 3-7 day temp-ban issued with no warnings. Mild sexual content will incur a 1-3 day temp ban with no warning. This rule also applies to any language other than English that is spoken in global chat.
 
 **Spamming Chat/Promoting Spam** - Any chat or /msg’s that repeat 3 times or more within one page of chat logs will be considered spam. Promoting spam is asking any question, or making any statement that would create mass amounts of useless chat. (ex, “what is everyone’s favorite number?”). This includes double posting messages. Using various characters to extend your msg such as "hi everyone!!!!!!!!!!!! how are youuuuuuuuuuuuu?" is also not allowed.
-Scamming - The act of attempting to scam a player of money with promise of service or product that is not given.
+
+**Scamming** - The act of attempting to scam a player of money or resources with a promise of service or product that is not given is not allowed.
 
 **Caps** - TALKING LIKE THIS, WITH THREE CAPITALIZED WORDS ON A LINE OR MORE IS NOT ALLOWED.
 
