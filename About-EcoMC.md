@@ -80,7 +80,7 @@ To complement and diversify the economic effects of DynamicShop, we use custom v
 
 Alongside /warp shop and /warp bazaar we use the Jobs plugin with Jobs Quests to integrate a modern RP element to our economy. Base Jobs income is very minimal, however Jobs Quests are an excellent way to earn both server currency as well as EcoCredits every day.
 
-**Chest Shops and Pwarps**
+**Chest Shops and Player Warps**
 
 To fuel the player-to-player economy we use Chest Shops in conjunction with Player Warps to give players the ability to create their own shops and make them publicly accessible.
 
