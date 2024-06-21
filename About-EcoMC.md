@@ -122,7 +122,7 @@ EcoCredits can be spent to buy donor ranks or special perks at `/warp ecstore`, 
 
 # EcoFAQ
 
-EcoFAQ is our easy-to-use information utility plugin that functions like a chat wiki bot. To use EcoFAQ simply type `??` in global chat to view a list of all the topics in the EcoFAQ database, and type `?<subject>` (example: `?detectors`) in global chat.
+EcoFAQ is our easy-to-use information utility plugin that functions like a chat wiki bot. To use EcoFAQ simply type `??` in global chat to view a list of all the topics in the EcoFAQ database, and type `?<subject>` (example: `?detectors`) in global chat to view or show another player information on the specified subject. EcoFAQ subject info messages are broadcast to all players.
 
 # EcoTech
 
