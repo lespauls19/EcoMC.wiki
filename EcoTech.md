@@ -130,7 +130,7 @@ The forge can hold up to 256 filament and up to 5 repairable items. It will proc
 
 Molecular Forges can be obtained from an EcoTech case at odds of 1/200, or purchased from the lower level of `/warp shop` for $1,750,000.
 
-# Mob Disruptors
+# Monster Disruptors
 Mob Disruptors are small, handheld devices that disrupt mob's brains, turning them against one another and preventing them from attacking you. They work in a cube with a side length of 41 blocks centered on the player. Using the disruptor consumes 5% of its charge. A Disruptor may be recharged by holding the disruptor with an Energy Cell in your inventory, then using the command `/tech recharge`.
 
 Mob Disruptors can be obtained from an EcoTech case at odds of 1/50, or purchased from the lower level of `/warp shop` for $549,999.99.
