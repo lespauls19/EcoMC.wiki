@@ -66,7 +66,7 @@ _NOTE: All worlds have a 6,000x6,000 world border._
 
 # Economy
 
-The foundation of our inflation combatting economy revolves around several complimentary economic features, the 1st of which is our DynamicShop plugin which integrates dynamic supply/demand based pricing and limited stock into the basic material server shops. 
+The foundation of our inflation-combatting economy revolves around several complimentary economic features. The centerpiece of these features is our DynamicShop plugin which integrates dynamic supply/demand based pricing and limited stock into the basic material server shops. 
 
 **Dynamic Shop**
 
