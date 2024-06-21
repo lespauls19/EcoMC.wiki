@@ -108,7 +108,7 @@ On EcoMC, we have a unique, non-P2W donor reward system that focuses on giving n
 * Monthly top voter event.
 * Monthly top donor event.
 * The Looter Case.
-* `/warp freecredit`.
+* `/warp freecredit`
 
 # EcoFAQ
 
