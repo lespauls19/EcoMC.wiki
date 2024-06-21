@@ -103,6 +103,8 @@ On EcoMC one of the primary methods of acquiring rare or OP items is from the im
 
 # EcoCredits/Donor System
 
+On EcoMC, we have a unique donor reward system that revolves around  
+
 # EcoFAQ
 
 # EcoTech
