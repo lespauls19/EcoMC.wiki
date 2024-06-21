@@ -82,7 +82,7 @@ Alongside /warp shop and /warp bazaar we use the Jobs plugin with Jobs Quests to
 
 **Chest Shops and Player Warps**
 
-To fuel the player-to-player economy we use Chest Shops in conjunction with Player Warps to give players the ability to create their own shops and make them publicly accessible.
+To fuel the player-to-player economy we use Chest Shops in conjunction with Player Warps to give players the ability to create their own shops in towns and make them publicly accessible.
 
 # McMMo
 
