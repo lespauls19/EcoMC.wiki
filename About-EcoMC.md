@@ -112,7 +112,7 @@ On EcoMC, we have a unique, non-P2W donor reward system that focuses on giving n
 
 EcoCredits can be spent to buy donor ranks or special perks at `/warp ecstore`, or paid/gifted/traded between other players like normal in-game currency.
 
-EcoCredit Commands:
+**EcoCredit Commands:**
 
 `/ecocredits get` - Displays your EcoCredit balance.
 
