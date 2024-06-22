@@ -6,11 +6,17 @@ Welcome to EcoMC! We offer a unique engaging one-of-a-kind modern economy Towny/
 
 <> - Required
 
-**General Commands**
+**Basic General Commands**
 
+**Basic Economy Commands**
 
+`/bal` - Displays your in-game balance.
 
-**Teleportation Commands**
+`/baltop` - Displays the top balance leaderboard.
+
+`/pay <player> <X>` - Pays another player $X in-game currency.
+
+**Basic Teleportation Commands**
 
 `/sethome {name}` - Sets a home location you can return to using `/home` or `/home <name>` if you have multiple homes.
 
