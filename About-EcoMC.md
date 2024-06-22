@@ -176,6 +176,8 @@ On EcoMC, you can create your own Player Warps for easier public access to shops
 
 # Key Drop
 
+On EcoMC, Case Keys can randomly drop while doing many different activities such as breaking blocks, killing mobs, and shearing mooshrooms. Key Drop chances can also be increased with in-game attainable perks. 
+
 # EcoTreasure
 
 # EcoMath
