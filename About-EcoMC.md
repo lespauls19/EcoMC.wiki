@@ -6,6 +6,8 @@ Welcome to EcoMC! We offer a unique engaging one-of-a-kind modern economy Towny/
 
 <> - Required
 
+[|] - Multiple Options
+
 **Basic General Commands**
 
 **Basic Economy Commands**
@@ -138,9 +140,21 @@ For details on Ecotech machines and gadgets go to the [EcoTech Page](https://git
 
 # Scrolls
 
+Scrolls is our extension of vanilla Minecraft enchanting which implements a new type of enchanting system that revolves around the creation of Scrolls. Scrolls are one-time-use Enchanted Books that have different effects on use. There 20 different scroll types with varying effects and rarities. Enchanting Scrolls is done in a crafting table and requires 1 book and 1 block of lapis as well as an XP cost of 150 XP points from your XP bar. 
+
 # EcoSlots
 
 # Pickup Filter
+
+Ever wish you could be more selective about which types of ground items you pickup? Well Pickup Filter brings that wish to life! Pickup Filter allows you blacklist or whitelist the picking up of different material types. You can only use whitelist mode or blacklist mode at one time. Using blacklist mode will block the pickup of all ground items on your material blacklist. Using whitelist mode will block the pickup of all ground items NOT on your material whitelist.
+
+`/pf blacklist` - Enables blacklist mode.
+
+`/pf whitelist` - Enables whitelist mode.
+
+`/pf [whitelist|blacklist] [add|remove] <material>` - Adds or removes the specified material from your whitelist or blacklist.
+
+`/pf list [whitelist|blacklist]` - Lists materials on your whitelist or blacklist
 
 # Player Warps
 
