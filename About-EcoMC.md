@@ -158,6 +158,22 @@ Ever wish you could be more selective about which types of ground items you pick
 
 # Player Warps
 
+On EcoMC, you can create your own Player Warps for easier public access to shops, grinders, or whatever your capitalistic jam is. Player Warps cost $100,000 to create and have a daily upkeep of $3,000.
+
+`/pwarp <name>` - Teleports to the specified pwarp.
+
+`/pwarp create <name>` - Creates a pwarp with the specified name.
+
+`/pwarp delete <name>` - Deletes the specified pwarp.
+
+`/pwarp move <name>` - Moves the specified pwarp to your location.
+
+`/pwarp rename <oldname> <newname>` - Renames the specified pwarp.
+
+`/pwarp give <name> <player>` - Gives the specified pwarp to another player.
+
+`/pwarp list` - Lists the pwarps you own.
+
 # Key Drop
 
 # EcoTreasure
