@@ -96,12 +96,13 @@ To fuel the player-to-player economy we use Chest Shops in conjunction with Play
 
 On EcoMC, one of the foundational anchors to the economy is XP bottles. This is made possible with our XP Bottling plugin which allows players to bottle their XP from their XP bar into bottles. Players can bottle standard XP bottles which contain 10 XP points as well as custom XP bottles that store any amount of XP in them. Glass bottles are a required ingredient to bottling XP.
 
+**Bottling Commands:**
+
 `/bottle stats` - Displays your XP.
 
 `/bottle get [X|max]` - Bottles X number of standard XP bottles or the maximum number of bottles you can bottle.
 
 `/bottle store [xpamt|levelsamtL|max]` - Bottles 1 custom XP bottle with the specified XP point amount, the specified amount of levels, or the maximum number amount of XP you can store.
-
 
 
 # McMMo
