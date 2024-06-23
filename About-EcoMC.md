@@ -195,4 +195,8 @@ EcoTreasure is a plugin that randomly spawns loot chests in Wild world and broad
 
 # EcoMath
 
+EcoMath is a simple math utility plugin that removes the need tab away from minecraft when calculating nerd math. EcoMath can calculate basic mathematical expressions and use basic operators `+ - / * ^` as well as basic mathematical functions such as sin, avg, or log.
+
+`/math <expression>` - Performs the requested calculation.
+
 # EcoEffects
