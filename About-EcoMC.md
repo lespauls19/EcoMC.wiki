@@ -193,6 +193,8 @@ On EcoMC, several different permanent potion effects are available for purchase 
 
 `/sethome {name}` - Sets a home location you can return to using `/home` or `/home <name>` if you have multiple homes.
 
+`/delhome {name}` - Deletes the specified home.
+
 `/home {name}` - Teleports you to your home.
 
 `/homes` - Lists your home(s).
