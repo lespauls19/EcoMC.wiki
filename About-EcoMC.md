@@ -1,45 +1,5 @@
 Welcome to EcoMC! We offer a unique engaging one-of-a-kind modern economy Towny/Survival experience with plugins and features you will find nowhere else alongside a friendly community and professional staff team. 
 
-# Basic Commands
-
-{} - Optional
-
-<> - Required
-
-[|] - Multiple Options
-
-**Basic General Commands**
-
-**Basic Economy Commands**
-
-`/bal` - Displays your in-game balance.
-
-`/baltop` - Displays the top balance leaderboard.
-
-`/pay <player> <X>` - Pays another player $X in-game currency.
-
-**Basic Teleportation Commands**
-
-`/sethome {name}` - Sets a home location you can return to using `/home` or `/home <name>` if you have multiple homes.
-
-`/home {name}` - Teleports you to your home.
-
-`/homes` - Lists your home(s).
-
-`/warps` - Lists all server Warps.
-
-`/warp <name>` - Teleports you to the specified warp.
-
-`/warps` - Lists all server Warps.
-
-`/tpa <player>` - Requests to teleport to another player.
-
-`/tpahere <player>` - Requests another player to teleport to you.
-
-`/t spawn {town name}` - Teleport to your town or another town.
-
-`/n spawn {nation name}` - Teleport to your nation spawn or another nation spawn.
-
 # Worlds
 
 _NOTE: All worlds have a 6,000x6,000 world border._
@@ -210,3 +170,43 @@ On EcoMC, several different permanent potion effects are available for purchase 
 `/ee off <effect>` - Disables the specified effect.
 
 `/ee <effect>` - Toggles the specified effect.
+
+# Basic Commands
+
+{} - Optional
+
+<> - Required
+
+[|] - Multiple Options
+
+**Basic General Commands**
+
+**Basic Economy Commands**
+
+`/bal` - Displays your in-game balance.
+
+`/baltop` - Displays the top balance leaderboard.
+
+`/pay <player> <X>` - Pays another player $X in-game currency.
+
+**Basic Teleportation Commands**
+
+`/sethome {name}` - Sets a home location you can return to using `/home` or `/home <name>` if you have multiple homes.
+
+`/home {name}` - Teleports you to your home.
+
+`/homes` - Lists your home(s).
+
+`/warps` - Lists all server Warps.
+
+`/warp <name>` - Teleports you to the specified warp.
+
+`/warps` - Lists all server Warps.
+
+`/tpa <player>` - Requests to teleport to another player.
+
+`/tpahere <player>` - Requests another player to teleport to you.
+
+`/t spawn {town name}` - Teleport to your town or another town.
+
+`/n spawn {nation name}` - Teleport to your nation spawn or another nation spawn.
