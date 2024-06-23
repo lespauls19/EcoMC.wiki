@@ -92,6 +92,18 @@ Alongside /warp shop and /warp bazaar we use the Jobs plugin with Jobs Quests to
 
 To fuel the player-to-player economy we use Chest Shops in conjunction with Player Warps to give players the ability to create their own shops in towns and make them publicly accessible.
 
+# XP Bottling
+
+On EcoMC, one of the foundational anchors to the economy is XP bottles. This is made possible with our XP Bottling plugin which allows players to bottle their XP from their XP bar into bottles. Players can bottle standard XP bottles which contain 10 XP points as well as custom XP bottles that store any amount of XP in them. Glass bottles are a required ingredient to bottling XP.
+
+`/bottle stats` - Displays your XP.
+
+`/bottle get [X|max]` - Bottles X number of standard XP bottles or the maximum number of bottles you can bottle.
+
+`/bottle store [xpamt|levelsamtL|max]` - Bottles 1 custom XP bottle with the specified XP point amount, the specified amount of levels, or the maximum number amount of XP you can store.
+
+
+
 # McMMo
 
 McMMo is an extensive skills and leveling RP plugin that mechanically enhances the quality of and diversifies gameplay. We use McMMo's classic leveling system which means all skills are capped at level 1,000. use `/<skill name>` to view info about a specific skill. For more info about different skills check out the McMMo [Wiki](https://wiki.mcmmo.org/). 
@@ -180,8 +192,8 @@ On EcoMC, Case Keys can randomly drop while doing many different activities such
 
 # EcoTreasure
 
+EcoTreasure is a plugin that randomly spawns loot chests in Wild world and broadcasts the approximate location to the server. Treasure Chests can contain many different types of loot such as rare materials, templates, gapples, enchanted gear, spawners, and more.
+
 # EcoMath
 
 # EcoEffects
-
-# XP Bottling
