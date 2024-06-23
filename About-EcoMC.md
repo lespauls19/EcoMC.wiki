@@ -200,3 +200,13 @@ EcoMath is a simple math utility plugin that removes the need tab away from mine
 `/math <expression>` - Performs the requested calculation.
 
 # EcoEffects
+
+On EcoMC, several different permanent potion effects are available for purchase at `/warp perk-shop`. The plugin that you can use to manage these effects is called EcoEffects. EcoEffects is togglable and strength customizable.
+
+**EcoEffects Commands:**
+
+`/ee on <effect> {level}` - Enables the specified effect.
+
+`/ee off <effect>` - Disables the specified effect.
+
+`/ee <effect>` - Toggles the specified effect.
