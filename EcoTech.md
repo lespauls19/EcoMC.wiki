@@ -119,6 +119,7 @@ Then, craft the Holographic Projector like this:
 Molecular Forges can be used to repair weapons, tools, and armor. To use it, you will first need to craft Forge Alloy Filament:
 
 ![image](https://github.com/lespauls19/EcoMC/assets/1322056/46f9a9e0-62de-4970-b24e-8904a665f615)
+![image](https://cdn.discordapp.com/attachments/937846464397340793/1254620798522753024/filamentrecipe.png?ex=667a282c&is=6678d6ac&hm=500ac7ddd739726d07ee58caa0a26a01317fef8188e18017e7062178c7d0a661&)
 
 This recipe is shapeless. Some players may be willing to sell you filament, saving you a step.
 
