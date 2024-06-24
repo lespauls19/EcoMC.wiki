@@ -73,7 +73,7 @@ _NOTE: Skills and leveling progressions may not be configured the same as defaul
 
 # Rules
 
-The full list of EcoMC rules can be found [here](https://github.com/lespauls19/EcoMC/wiki/Rules)
+The full list of EcoMC rules can be found [here](https://github.com/lespauls19/EcoMC/wiki/Rules).
 
 # Cases and Keys (Crates)
 
