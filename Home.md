@@ -38,11 +38,11 @@ The foundation of our inflation-combatting economy revolves around several compl
 
 **Dynamic Shop**
 
-The DynamicShop server shops are limited to basic ores/valuables to establish a dynamic baseline value of the most valuable basic materials (iron, copper, gold, coal, redstone, xp bottle, emerald, diamond) against the server currency. 
+The DynamicShop server shops at `/warp shop` are limited to basic ores/valuables to establish a dynamic baseline value of the most valuable basic materials (iron, copper, gold, coal, redstone, xp bottle, emerald, diamond) against the server currency. 
 
 **Bazaar**
 
-To complement and diversify the economic effects of DynamicShop, we use custom villagers at our Bazaar with custom trades that serve 2 main purposes, easier access to some items via expensive emerald trades, and more importantly, creating locked ratios between several different basic material values. 
+To complement and diversify the economic effects of DynamicShop, we use custom villagers at our Bazaar `/warp bazaar` with custom trades that serve 2 main purposes, easier access to some items via expensive emerald trades, and more importantly, creating locked ratios between several different basic material values. 
 
 **Jobs and Quests**
 
