@@ -54,7 +54,10 @@ Alongside /warp shop and /warp bazaar we use the Jobs plugin with Jobs Quests to
 
 ### Chest Shops and Player Warps
 
-To fuel the player-to-player economy we use Chest Shops in conjunction with Player Warps to give players the ability to create their own shops in towns and make them publicly accessible.
+To fuel the player-to-player economy we use Chest Shops in conjunction with Player Warps to give players the ability to create their own shops in towns and make them publicly accessible. Player Warp commands can be viewed [here](https://github.com/lespauls19/EcoMC/wiki#player-warps)
+
+To make a chest shop, simply place a sign above or on the chest you wish to use as a shop and use the following format:
+![image](https://cdn.discordapp.com/attachments/937846464397340793/1254633096427606107/image.png?ex=667a33a0&is=6678e220&hm=7604d7b0d81bedf810b2ed1b7cffb56953534974092390c96a31d079a854f671&)
 
 # XP Bottling
 
