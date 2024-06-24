@@ -174,6 +174,8 @@ On EcoMC, several different permanent potion effects are available for purchase 
 
 `/ee <effect>` - Toggles the specified effect.
 
+`/ee list-aliases` - Lists all effect aliases.
+
 # Basic Commands
 
 {} - Optional
