@@ -86,7 +86,7 @@ Open or preview cases at `/warp cases`. You can also `/cr preview <case collecti
 
 # EcoCredits/Donor System
 
-On EcoMC, we have a unique, non-P2W donor reward system that focuses on giving non-donors the means to access any perks that someone could access from donating. This system is centered around EcoCredits, our in-game donor credit currency. EcoCredits have a 1:1 ratio to USD. EcoCredits can be acquired via donation to the server on our [store](https://ecomc.craftingstore.net/category/430640). EcoCredits can also be acquired in several different ways without server donation such as:
+On EcoMC, we have a unique, non-P2W donor reward system that focuses on giving non-donors the means to access any perks that someone could access from donating. This system is centered around EcoCredits, our in-game donor credit currency. EcoCredits have a 1:1 ratio to USD. EcoCredits can be acquired via donation to the server on our official [webstore](https://ecomc.craftingstore.net/category/430640). EcoCredits can also be acquired in several different ways without server donation such as:
 * Daily voting rewards.
 * Jobs Quests.
 * Monthly top voter event.
