@@ -40,11 +40,11 @@ The foundation of our inflation-combatting economy revolves around several compl
 
 The DynamicShop server shops at `/warp shop` are limited to basic ores/valuables to establish a dynamic baseline value of the most valuable basic materials (iron, copper, gold, coal, redstone, xp bottle, emerald, diamond) against the server currency. 
 
-**Bazaar**
+### Bazaar
 
 To complement and diversify the economic effects of DynamicShop, we use custom villagers at our Bazaar `/warp bazaar` with custom trades that serve 2 main purposes, easier access to some items via expensive emerald trades, and more importantly, creating locked ratios between several different basic material values. 
 
-**Jobs and Quests**
+### Jobs and Quests
 
 Alongside /warp shop and /warp bazaar we use the Jobs plugin with Jobs Quests to integrate a modern RP element to our economy. Base Jobs income is very minimal, however Jobs Quests are an excellent way to earn both server currency as well as EcoCredits every day. On EcoMC, there are 4 Jobs: Miner, Digger, Farmer, and Woodcutter. Each player is allowed to join two jobs at a time and will receive two daily quests for each job. 
 
@@ -52,7 +52,7 @@ Alongside /warp shop and /warp bazaar we use the Jobs plugin with Jobs Quests to
 
 `/jobs quests` - Opens the Quests GUI.
 
-**Chest Shops and Player Warps**
+### Chest Shops and Player Warps
 
 To fuel the player-to-player economy we use Chest Shops in conjunction with Player Warps to give players the ability to create their own shops in towns and make them publicly accessible.
 
