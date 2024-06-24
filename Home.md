@@ -36,7 +36,7 @@ _NOTE: All worlds have a 6,000x6,000 world border._
 
 The foundation of our inflation-combatting economy revolves around several complimentary economic features. The centerpiece of these features is our DynamicShop plugin which integrates dynamic supply/demand based pricing and limited stock into the basic material server shops. 
 
-**Dynamic Shop**
+## Dynamic Shop
 
 The DynamicShop server shops at `/warp shop` are limited to basic ores/valuables to establish a dynamic baseline value of the most valuable basic materials (iron, copper, gold, coal, redstone, xp bottle, emerald, diamond) against the server currency. 
 
