@@ -46,7 +46,11 @@ To complement and diversify the economic effects of DynamicShop, we use custom v
 
 **Jobs and Quests**
 
-Alongside /warp shop and /warp bazaar we use the Jobs plugin with Jobs Quests to integrate a modern RP element to our economy. Base Jobs income is very minimal, however Jobs Quests are an excellent way to earn both server currency as well as EcoCredits every day.
+Alongside /warp shop and /warp bazaar we use the Jobs plugin with Jobs Quests to integrate a modern RP element to our economy. Base Jobs income is very minimal, however Jobs Quests are an excellent way to earn both server currency as well as EcoCredits every day. On EcoMC, there are 4 Jobs: Miner, Digger, Farmer, and Woodcutter. Each player is allowed to join two jobs at a time and will receive two daily quests for each job. 
+
+`/jobs browse` - Opens the Jobs GUI.
+
+`/jobs quests` - Opens the Quests GUI.
 
 **Chest Shops and Player Warps**
 
