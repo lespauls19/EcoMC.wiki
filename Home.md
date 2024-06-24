@@ -77,10 +77,12 @@ The full list of EcoMC rules can be found [here](https://github.com/lespauls19/E
 
 # Cases and Keys (Crates)
 
-On EcoMC one of the primary methods of acquiring rare or OP items is from the implementation of Cases and Keys. There are several different Case Collections which have 4 tiers of prizes: Common, Uncommon, Rare, and Mythic tier. Each Case Collection can only be opened by its respective Key. There are a number of different ways to acquire Keys including:
+On EcoMC one of the primary methods of acquiring rare or OP items is from the implementation of Cases and Keys. There are several different Case Collections which have 4 tiers of prizes: Common, Uncommon, Rare, and Mythic tier. Each Case Collection can only be opened by its respective Key. There are several different ways to acquire Keys including:
 * Random Key drops from activities such as breaking blocks, killing mobs, and shearing.
 * Purchasing keys in limited amounts for $50,000/key.
 * Buying keys with EcoCredits.
+
+Open or preview cases at `/warp cases`. You can also `/cr preview <case collection>` to preview cases.
 
 # EcoCredits/Donor System
 
