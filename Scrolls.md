@@ -2,7 +2,7 @@
 
 _NOTE: Scrolls are listed from most to least common._
 
-* **Scroll of Healing** Effect: Heals to max health.
+* **Scroll of Healing** Effect: Heals you to max health.
 
 * **Scroll of Group Healing** Effect: Heals to max health all players in a 10 block radius.
  
