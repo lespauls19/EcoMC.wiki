@@ -28,9 +28,9 @@ _NOTE: All worlds have a 6,000x6,000 world border._
 
 `Outpost Plot Claim Cost: $50,000`
 
-**The Nether** world is configured and accessible as normal with the exception of `/fly` being disabled.
+**The Nether** world is like Wild World with configuration and accessibility being the same as Vanilla with the exception of `/fly` being disabled.
 
-**The End** world is also configured and accessible as normal with the exception of `/fly` being disabled.
+**The End** world is like Wild World with configuration and accessibility being the same as Vanilla with the exception of `/fly` being disabled.
 
 # Economy
 
