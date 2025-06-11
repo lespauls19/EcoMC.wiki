@@ -159,6 +159,12 @@ On EcoMC, you can create your own Player Warps for easier public access to shops
 
 `/pwarp list` - Lists the pwarps you own.
 
+`/pwarp all <page>` - Lists all pwarps on the server in a GUI.
+
+`/pwarp icon <name> <material>` - Change the pwarp icon material type in the GUI display.
+
+`/pwarp desc <name> <description>` - Change the pwarp description in the GUI display.
+
 # Key Drop
 
 On EcoMC, Case Keys can randomly drop while doing many different activities such as breaking blocks, killing mobs, and shearing mooshrooms. Key Drop chances can also be increased with in-game attainable perks. 
