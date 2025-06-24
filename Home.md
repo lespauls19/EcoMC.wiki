@@ -38,7 +38,7 @@ The foundation of our inflation-combatting economy revolves around several compl
 
 ### Dynamic Shop
 
-The DynamicShop server shops at `/warp shop` are limited to basic ores/valuables to establish a dynamic baseline value of the most valuable basic materials (iron, copper, gold, coal, redstone, xp bottle, emerald, diamond) against the server currency. 
+The DynamicShop server shops at `/warp shop` is the foundation of our inflation-combatting economy and are limited to basic ores/valuables to establish a dynamic baseline value of the most valuable basic materials (iron, copper, gold, coal, redstone, xp bottle, emerald, diamond) against the server currency. Each shop has a limited reserve quantity available for sale and uses dynamic pricing based on supply and demand.
 
 ### Bazaar
 
