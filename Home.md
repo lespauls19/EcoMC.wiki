@@ -65,8 +65,6 @@ _NOTE: Buy$ is the price you wish to sell the item for. Sell$ is the price you w
 
 On EcoMC, vanilla villager restock cooldown times are increased from default vanilla settings. For Mending, Silk touch, Infinity, Fortune, and Looting enchantment trades, there is a 3 day (real time) restock cooldown and reduced stock. For all other trades, there is a 1 hour restock cooldown.
 
-On EcoMC, one of the foundational anchors to the economy is XP bottles. This is made possible with our XP Bottling plugin which allows players to bottle their XP from their XP bar into bottles. Players can bottle standard XP bottles which contain 10 XP points as well as custom XP bottles that store any amount of XP in them. Glass bottles are a required ingredient to bottling XP.
-
 # XP Bottling
 
 On EcoMC, one of the foundational anchors to the economy is XP bottles. This is made possible with our XP Bottling plugin which allows players to bottle their XP from their XP bar into bottles. Players can bottle standard XP bottles which contain 10 XP points as well as custom XP bottles that store any amount of XP in them. Glass bottles are a required ingredient to bottling XP.
