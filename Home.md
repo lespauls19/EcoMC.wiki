@@ -137,6 +137,10 @@ Scrolls is our extension of vanilla Minecraft enchanting which implements a new 
 
 The full list of Scroll types can be found [here](https://github.com/lespauls19/EcoMC/wiki/Scrolls#scroll-types-list).
 
+# Template Crafting
+
+On EcoMC, crafting templates has an XP cost of 500 xp.
+
 # Pickup Filter
 
 Ever wish you could be more selective about which types of ground items you pickup? Well Pickup Filter brings that wish to life! Pickup Filter allows you blacklist or whitelist the picking up of different material types. You can only use whitelist mode or blacklist mode at one time. Using blacklist mode will block the pickup of all ground items on your material blacklist. Using whitelist mode will block the pickup of all ground items NOT on your material whitelist.
