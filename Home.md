@@ -93,6 +93,10 @@ On EcoMC one of the primary methods of acquiring rare or OP items is from the im
 
 Open or preview cases at `/warp cases`. You can also `/cr preview <case collection>` to preview cases.
 
+# Key Drop
+
+On EcoMC, Case Keys can randomly drop while doing many different activities such as breaking blocks, killing mobs, and shearing mooshrooms. Key Drop chances can also be increased with in-game attainable perks. Mining, Digging, and Attacking McMMO activated abilities also increase drop chances for block breaks and mob kills respectively. Fortune and Looting enchantments on tools also increase drop chances for block breaks and mob kills respectively.
+
 # EcoCredits/Donor System
 
 On EcoMC, we have a unique, non-P2W donor reward system that focuses on giving non-donors the means to access any perks that someone could access from donating. This system is centered around EcoCredits, our in-game donor credit currency. EcoCredits have a 1:1 ratio to USD. EcoCredits can be acquired via donation to the server on our official [webstore](https://ecomc.craftingstore.net/category/430640). EcoCredits can also be acquired in several different ways without server donation such as:
@@ -163,11 +167,7 @@ On EcoMC, you can create your own Player Warps for easier public access to shops
 
 `/pwarp icon <name> <material>` - Change the pwarp icon material type in the GUI display.
 
-`/pwarp desc <name> <description>` - Change the pwarp description in the GUI display.
-
-# Key Drop
-
-On EcoMC, Case Keys can randomly drop while doing many different activities such as breaking blocks, killing mobs, and shearing mooshrooms. Key Drop chances can also be increased with in-game attainable perks. 
+`/pwarp desc <name> <description>` - Change the pwarp description in the GUI display. 
 
 # EcoTreasure
 
