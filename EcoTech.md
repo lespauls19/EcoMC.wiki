@@ -135,5 +135,11 @@ Monster Disruptors are small, handheld devices that disrupt mob's brains, turnin
 
 Monster Disruptors can be obtained from an EcoTech case at odds of 1/50, or purchased from the lower level of `/warp shop` for $549,999.99.
 
+# Signal Boosters
+
+Signal Boosters are an EcoTech Gadget which allows the range boosting of limited range EcoTech Gadgets like Detectors and Disruptors. Installing signal boosters requires 1000xp and can be done using the /tech installbooster command with the Gadget to be boosted in hand. 
+Each boost increases the range of the Gadget by 5 blocks. 
+Detectors can be boosted up to 3 times while Disruptors can be boosted up to 6 times.
+
 # Boosted Beacons
 Boosted Beacons are currently in development. Check back soon!
