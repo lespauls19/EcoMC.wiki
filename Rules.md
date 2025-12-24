@@ -60,3 +60,5 @@ Any behavior that does not fall under any of the main rules that is deemed inapp
 **(Mayor) Taxes** - Your town taxes must be listed if you have specific taxes (embassy/shop/plot tax) but only IF you want these standardized rules to be applied in your favor. Also, your town taxes must not change rapidly from day to day in order to scam money out of unsuspecting residents.
 
 **(Mayor) Claiming** - Claiming an outpost or expanding your town within 3 claim blocks of another town without the expressed consent of the other town's mayor is not allowed. The usage of an outpost to prevent expansion or wall in another town is also not allowed.
+
+**(Mayor) Wilderness Usage** - With the addition of wilderness build access, Mayors/Architects are expected to use this privilege for aesthetic purposes only. Griefing or usage of towny wilderness for resource extraction is strictly prohibited.
