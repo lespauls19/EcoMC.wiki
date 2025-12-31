@@ -141,5 +141,9 @@ Signal Boosters are an EcoTech Gadget which allows the range boosting of limited
 Each boost increases the range of the Gadget by 5 blocks. 
 Detectors can be boosted up to 3 times while Disruptors can be boosted up to 6 times.
 
+# Remote Redstone Switches
+
+Remote Switches are an EcoTech Gadget which allows remote control of powerable redstone Receiver block. Remote Switches must be paired to a designated Receiver in order to function. Configuring or pairing Remotes requires putting the Remote in off-hand slot. To pair a Remote, break the desired target Receiver block with the Remote in off-hand (Do the same thing but crouched to unpair). Use /tech switch for more configuration command info.
+
 # Boosted Beacons
 Boosted Beacons are currently in development. Check back soon!
