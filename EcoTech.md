@@ -14,7 +14,7 @@ Microchips are one of the primary ingredients found in all EcoTech Machine/Gadge
 <img width="571" height="159" alt="image" src="https://github.com/user-attachments/assets/75d2fe48-d0ae-4519-a2e6-a8940acd07b8" />
 
 # Blueprints
-Blueprints are the primary ingredient required in all EcoTech Machine/Gadget recipes. Crafting the blueprint recipe must be done in a Schematics Table crafting menu. Each blueprint has it's own Machine/Gadget type and respective subtypes which are semi randomly generated when each blueprint is crafted. The blueprint recipe has an additional crafting cost of 1,000 XP.
+Blueprints are the other primary ingredient required in all EcoTech Machine/Gadget recipes. Crafting the blueprint recipe must be done in a Schematics Table crafting menu. Each blueprint has it's own Machine/Gadget type and respective subtypes which are semi randomly generated when each blueprint is crafted. The blueprint recipe has an additional crafting cost of 1,000 XP.
 
 **Blueprinting recipe:**
 
