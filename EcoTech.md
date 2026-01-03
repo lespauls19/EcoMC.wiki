@@ -10,7 +10,9 @@ Microchips are one of the primary ingredients found in most EcoTech Machine/Gadg
 <img width="571" height="159" alt="image" src="https://github.com/user-attachments/assets/75d2fe48-d0ae-4519-a2e6-a8940acd07b8" />
 
 # Blueprints
-Blueprints are the primary ingredient required in all EcoTech Machine/Gadget recipes. Crafting the blueprint recipe must be done in a Schematics Table crafting menu. Each blueprint has it's own Machine/Gadget type and respective subtypes which are semi randomly generated when each blueprint is crafted.
+Blueprints are the primary ingredient required in all EcoTech Machine/Gadget recipes. Crafting the blueprint recipe must be done in a Schematics Table crafting menu. Each blueprint has it's own Machine/Gadget type and respective subtypes which are semi randomly generated when each blueprint is crafted. Blueprinting recipe:
+
+<img width="410" height="142" alt="image" src="https://github.com/user-attachments/assets/32caff50-bd28-428c-8d5b-d21324362e87" />
 
 # Tech Recipes
 Each type of Machine/Gadget has it's own recipe, the respective subtypes (if there are any) of the blueprint in the recipe corresponds to the subtypes of the resulting Machine/Gadget (Example: A detector recipe with a redstone detector blueprint will yield a redstone detector).
