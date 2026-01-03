@@ -6,6 +6,7 @@ Schematics Tables are the foundation of the EcoTech blueprinting system. Right-c
 
 # Microchips
 Microchips are one of the primary ingredients found in most EcoTech Machine/Gadget recipes. Microchip recipe:
+
 <img width="571" height="159" alt="image" src="https://github.com/user-attachments/assets/75d2fe48-d0ae-4519-a2e6-a8940acd07b8" />
 
 # Blueprints
