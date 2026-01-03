@@ -1,3 +1,15 @@
+# Schematics Tables
+Schematics Tables are the foundation of the EcoTech blueprinting system. Right-clicking a Schematics Table block will open a crafting table menu where the blueprint recipe (4 Lapis blocks & 1 paper) is the only recipe you can craft. Crafting this recipe has an XP cost of 1,000 and will yield a random blueprint.
+
+#Microchips
+Microchips are one of the primary ingredients found in most EcoTech Machine/Gadget recipes.
+Recipe: 
+<img width="571" height="159" alt="image" src="https://github.com/user-attachments/assets/75d2fe48-d0ae-4519-a2e6-a8940acd07b8" />
+
+
+#Blueprints
+Blueprints are the primary ingredient 
+
 # Detectors
 Detectors are small, hand-held devices that allow the user to find ores or chests nearby. The range of the detector can vary, but is typically 25 blocks. Using a detector will decrease its charge level by 2%. A detector can be recharged by holding the detector with an Energy Cell in your inventory, then using the command `/tech recharge`.
 
