@@ -19,6 +19,29 @@ Each type of Machine/Gadget has it's own recipe, the respective subtypes (if the
 
 The Machine/Gadget recipes are as follows:
 
+**Extractor Recipe**
+
+<img width="536" height="155" alt="image" src="https://github.com/user-attachments/assets/d22c2023-516d-451f-8b2e-e15fa11c5752" />
+
+**Detector Recipe**
+
+<img width="496" height="172" alt="image" src="https://github.com/user-attachments/assets/11ddcfaa-cb46-4f69-88f3-2561809b92a0" />
+
+**Forge Recipe**
+
+<img width="504" height="157" alt="image" src="https://github.com/user-attachments/assets/9f0e5e27-462d-464c-90aa-ae286aec66ee" />
+
+**Signal Booster Recipe**
+
+<img width="471" height="151" alt="image" src="https://github.com/user-attachments/assets/fe25a7be-4528-4939-81ea-f2a2a3bdb134" />
+
+**Remote Switch Recipe**
+
+<img width="536" height="160" alt="image" src="https://github.com/user-attachments/assets/7bc2f22b-22b4-4771-9d81-e9cf9acd4417" />
+
+**Monster Disruptor Recipe**
+
+<img width="458" height="158" alt="image" src="https://github.com/user-attachments/assets/bad3ae53-1e62-4cd1-9c94-ed91784214aa" />
 
 
 # Detectors
