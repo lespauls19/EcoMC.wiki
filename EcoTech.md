@@ -1,13 +1,23 @@
 # Schematics Tables
-Schematics Tables are the foundation of the EcoTech blueprinting system. Right-clicking a Schematics Table block will open a crafting table menu where the blueprint recipe (4 Lapis blocks & 1 paper) is the only recipe you can craft. Crafting this recipe has an XP cost of 1,000 and will yield a random blueprint.
+Schematics Tables are the foundation of the EcoTech blueprinting system. Right-clicking a Schematics Table block will open a crafting menu where the blueprint recipe (4 Lapis blocks & 1 paper) is the only recipe you can craft. Crafting this recipe has an XP cost of 1,000 and will yield a random blueprint. 
+
+Schematics Table recipe: 
+<img width="274" height="141" alt="image" src="https://github.com/user-attachments/assets/1de24013-53ab-4997-8d4b-3ff370d0c9da" />
+
 
 # Microchips
 Microchips are one of the primary ingredients found in most EcoTech Machine/Gadget recipes. Microchip recipe:
 <img width="571" height="159" alt="image" src="https://github.com/user-attachments/assets/75d2fe48-d0ae-4519-a2e6-a8940acd07b8" />
 
-
 # Blueprints
-Blueprints are the primary ingredient 
+Blueprints are the primary ingredient required in all EcoTech Machine/Gadget recipes. Crafting the blueprint recipe must be done in a Schematics Table crafting menu. Each blueprint has it's own Machine/Gadget type and respective subtypes which are semi randomly generated when each blueprint is crafted.
+
+# Tech Recipes
+Each type of Machine/Gadget has it's own recipe, the respective subtypes (if there are any) of the blueprint in the recipe corresponds to the subtypes of the resulting Machine/Gadget (Example: A detector recipe with a redstone detector blueprint will yield a redstone detector).
+
+The Machine/Gadget recipes are as follows:
+
+
 
 # Detectors
 Detectors are small, hand-held devices that allow the user to find ores or chests nearby. The range of the detector can vary, but is typically 25 blocks. Using a detector will decrease its charge level by 2%. A detector can be recharged by holding the detector with an Energy Cell in your inventory, then using the command `/tech recharge`.
