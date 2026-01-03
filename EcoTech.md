@@ -2,7 +2,7 @@
 Schematics Tables are the foundation of the EcoTech blueprinting system. Right-clicking a Schematics Table block will open a crafting table menu where the blueprint recipe (4 Lapis blocks & 1 paper) is the only recipe you can craft. Crafting this recipe has an XP cost of 1,000 and will yield a random blueprint.
 
 # Microchips
-Microchips are one of the primary ingredients found in most EcoTech Machine/Gadget recipes. The recipe for Microchips is shown below.
+Microchips are one of the primary ingredients found in most EcoTech Machine/Gadget recipes. Microchip recipe:
 <img width="571" height="159" alt="image" src="https://github.com/user-attachments/assets/75d2fe48-d0ae-4519-a2e6-a8940acd07b8" />
 
 
