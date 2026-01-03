@@ -1,16 +1,22 @@
 # Schematics Tables
-Schematics Tables are the foundation of the EcoTech blueprinting system. Right-clicking a Schematics Table block will open a crafting menu where the blueprint recipe (4 Lapis blocks & 1 paper) is the only recipe you can craft. Crafting this recipe has an XP cost of 1,000 and will yield a random blueprint. Schematics Table recipe:
+Schematics Tables are the foundation of the EcoTech blueprinting system. Right-clicking a Schematics Table block will open a crafting menu where the blueprint recipe (4 Lapis blocks & 1 paper) is the only recipe you can craft. Crafting this recipe has an XP cost of 1,000 and will yield a random blueprint. 
+
+**Schematics Table recipe:**
 
 <img width="274" height="141" alt="image" src="https://github.com/user-attachments/assets/1de24013-53ab-4997-8d4b-3ff370d0c9da" />
 
 
 # Microchips
-Microchips are one of the primary ingredients found in most EcoTech Machine/Gadget recipes. Microchip recipe:
+Microchips are one of the primary ingredients found in most EcoTech Machine/Gadget recipes. 
+
+**Microchip recipe:**
 
 <img width="571" height="159" alt="image" src="https://github.com/user-attachments/assets/75d2fe48-d0ae-4519-a2e6-a8940acd07b8" />
 
 # Blueprints
-Blueprints are the primary ingredient required in all EcoTech Machine/Gadget recipes. Crafting the blueprint recipe must be done in a Schematics Table crafting menu. Each blueprint has it's own Machine/Gadget type and respective subtypes which are semi randomly generated when each blueprint is crafted. Blueprinting recipe:
+Blueprints are the primary ingredient required in all EcoTech Machine/Gadget recipes. Crafting the blueprint recipe must be done in a Schematics Table crafting menu. Each blueprint has it's own Machine/Gadget type and respective subtypes which are semi randomly generated when each blueprint is crafted. 
+
+**Blueprinting recipe:**
 
 <img width="410" height="142" alt="image" src="https://github.com/user-attachments/assets/32caff50-bd28-428c-8d5b-d21324362e87" />
 
@@ -19,27 +25,27 @@ Each type of Machine/Gadget has it's own recipe, the respective subtypes (if the
 
 The Machine/Gadget recipes are as follows:
 
-**Extractor Recipe**
+**Extractor Recipe:**
 
 <img width="536" height="155" alt="image" src="https://github.com/user-attachments/assets/d22c2023-516d-451f-8b2e-e15fa11c5752" />
 
-**Detector Recipe**
+**Detector Recipe:**
 
 <img width="496" height="172" alt="image" src="https://github.com/user-attachments/assets/11ddcfaa-cb46-4f69-88f3-2561809b92a0" />
 
-**Forge Recipe**
+**Forge Recipe:**
 
 <img width="504" height="157" alt="image" src="https://github.com/user-attachments/assets/9f0e5e27-462d-464c-90aa-ae286aec66ee" />
 
-**Signal Booster Recipe**
+**Signal Booster Recipe:**
 
 <img width="471" height="151" alt="image" src="https://github.com/user-attachments/assets/fe25a7be-4528-4939-81ea-f2a2a3bdb134" />
 
-**Remote Switch Recipe**
+**Remote Switch Recipe:**
 
 <img width="536" height="160" alt="image" src="https://github.com/user-attachments/assets/7bc2f22b-22b4-4771-9d81-e9cf9acd4417" />
 
-**Monster Disruptor Recipe**
+**Monster Disruptor Recipe:**
 
 <img width="458" height="158" alt="image" src="https://github.com/user-attachments/assets/bad3ae53-1e62-4cd1-9c94-ed91784214aa" />
 
