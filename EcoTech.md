@@ -1,6 +1,6 @@
 # Schematics Tables
-Schematics Tables are the foundation of the EcoTech blueprinting system. Right-clicking a Schematics Table block will open a crafting menu where the blueprint recipe (4 Lapis blocks & 1 paper) is the only recipe you can craft. Crafting this recipe has an XP cost of 1,000 and will yield a random blueprint. 
-Schematics Table recipe: 
+Schematics Tables are the foundation of the EcoTech blueprinting system. Right-clicking a Schematics Table block will open a crafting menu where the blueprint recipe (4 Lapis blocks & 1 paper) is the only recipe you can craft. Crafting this recipe has an XP cost of 1,000 and will yield a random blueprint. Schematics Table recipe:
+
 <img width="274" height="141" alt="image" src="https://github.com/user-attachments/assets/1de24013-53ab-4997-8d4b-3ff370d0c9da" />
 
 
