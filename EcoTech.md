@@ -35,7 +35,7 @@ The Machine/Gadget recipes are as follows:
 
 **Forge Recipe:**
 
-<img width="504" height="157" alt="image" src="https://github.com/user-attachments/assets/9f0e5e27-462d-464c-90aa-ae286aec66ee" />
+<img width="493" height="117" alt="image" src="https://github.com/user-attachments/assets/9119b13b-9b59-48ae-bb27-d5cd7640697b" />
 
 **Signal Booster Recipe:**
 
