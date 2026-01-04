@@ -178,7 +178,7 @@ Then, you'll need to put the filament and the items to be repaired into the forg
 
 ![image](https://github.com/lespauls19/EcoMC/assets/1322056/71d32bc4-69cb-405e-8339-535ad0aac0f6)
 
-The forge can hold up to 256 filament and up to 5 repairable items. It will process all items at once. When you are ready to start the forge, click the Red Concrete to turn the forge on. Then, when you're ready to remove your equipment, click the Green Concrete to turn off the machine. 1 filament equates to +7 durability for each item in the forge.
+The forge can hold up to 256 filament and up to 5 repairable items. It will process all items at once. When you are ready to start the forge, click the Red Concrete to turn the forge on. Then, when you're ready to remove your equipment, click the Green Concrete to turn off the machine. 1 filament equates to +10 durability for each item in the forge.
 
 Molecular Forges can be obtained from an EcoTech case at odds of 1/200, or purchased from the lower level of `/warp shop` for $1,750,000.
 
