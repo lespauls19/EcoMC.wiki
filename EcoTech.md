@@ -49,6 +49,10 @@ The Machine/Gadget recipes are as follows:
 
 <img width="458" height="158" alt="image" src="https://github.com/user-attachments/assets/bad3ae53-1e62-4cd1-9c94-ed91784214aa" />
 
+**Turret Recipe**
+
+<img width="295" height="140" alt="image" src="https://github.com/user-attachments/assets/3c97396a-1713-4284-8660-179a56e83fe7" />
+
 
 # Detectors
 Detectors are small, hand-held devices that allow the user to find ores or chests nearby. The range of the detector can vary, but is typically 25 blocks. Using a detector will decrease its charge level by 2%. A detector can be recharged by holding the detector with an Energy Cell in your inventory, then using the command `/tech recharge`.
