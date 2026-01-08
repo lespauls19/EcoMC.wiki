@@ -49,7 +49,7 @@ The Machine/Gadget recipes are as follows:
 
 <img width="458" height="158" alt="image" src="https://github.com/user-attachments/assets/bad3ae53-1e62-4cd1-9c94-ed91784214aa" />
 
-**Turret Recipe**
+**Turret Recipe:**
 
 <img width="295" height="140" alt="image" src="https://github.com/user-attachments/assets/3c97396a-1713-4284-8660-179a56e83fe7" />
 
