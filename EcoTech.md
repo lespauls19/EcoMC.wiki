@@ -29,7 +29,7 @@ The Machine/Gadget recipes are as follows:
 
 <img width="536" height="155" alt="image" src="https://github.com/user-attachments/assets/d22c2023-516d-451f-8b2e-e15fa11c5752" />
 
-**Detector Recipe:**
+***Detector Recipe:***
 
 <img width="496" height="172" alt="image" src="https://github.com/user-attachments/assets/11ddcfaa-cb46-4f69-88f3-2561809b92a0" />
 
