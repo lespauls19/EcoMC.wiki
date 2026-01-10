@@ -81,6 +81,7 @@ The following detectors can be purchased in the lower level of `/warp shop`:
 Energy Cells are custom items used to recharge some handheld tech items.
 
 ***Energy Cell Recipe:***
+
 ![image](https://github.com/lespauls19/EcoMC/assets/1322056/4c014fbc-b728-4914-9689-5c7de283ecfe)
 
 This recipe is shapeless.
