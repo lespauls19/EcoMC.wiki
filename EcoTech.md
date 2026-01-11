@@ -223,7 +223,7 @@ Auto Turrets are a placeable EcoTech gadget that will auto target the nearest En
 
 # Equipment Monitors
 
-Equipment Monitors are single-use EcoTech devices which can be installed on any equipment with durability using the `/tech installmonitor` command. Equipment monitors will provide warnings when the equipment the monitor is installed on falls below 50%, 10%, 5%, and 1% remaining durability.  
+Equipment Monitors are single-use EcoTech devices which can be installed on any equipment with durability using the `/tech installmonitor` command which has an XP cost of 200 XP. Equipment monitors will provide warnings when the equipment the monitor is installed on falls below 50%, 10%, 5%, and 1% remaining durability.  
 
 # Boosted Beacons
 Boosted Beacons are currently in development. Check back soon!
