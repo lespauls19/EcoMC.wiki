@@ -59,6 +59,10 @@ The Machine/Gadget recipes are as follows:
 
 <img width="295" height="140" alt="image" src="https://github.com/user-attachments/assets/3c97396a-1713-4284-8660-179a56e83fe7" />
 
+***Equipment Monitor Recipe:***
+
+<img width="264" height="147" alt="image" src="https://github.com/user-attachments/assets/4e38cea4-0bb5-4272-9d7e-12980da01814" />
+
 
 # Detectors
 Detectors are small, hand-held devices that allow the user to find ores or chests nearby. The range of the detector can vary, but is typically 25 blocks. Using a detector will decrease its charge level by 2%. A detector can be recharged by holding the detector with an Energy Cell in your inventory, then using the command `/tech recharge`.
@@ -216,6 +220,10 @@ Remote Switches are an EcoTech Gadget which allows remote control of powerable r
 # Auto Turrets
 
 Auto Turrets are a placeable EcoTech gadget that will auto target the nearest Enemy mobs within range with a volley of its turret projectile type approximately every 2-3 seconds. Auto Turrets are Signal Booster compatible and can be boosted up to 3 times. Auto Turrets come in 3 range tiers: Short-range (20 blocks), Medium-range (40 blocks), and Long-range (60 blocks). Auto Turrets currently have 2 available projectile types: Standard arrows, and Spectral arrows, the latter of which is slightly rarer, has increased projectile speed, and does increased damage.
+
+#Equipment Monitor
+
+Equipment Monitors are single-use EcoTech devices which can be installed on any equipment with durability using the `/tech installmonitor` command. Equipment monitors will provide warning when the equipment the monitor is installed on falls below 50%, 10%, 5%, and 1% remaining durability.  
 
 # Boosted Beacons
 Boosted Beacons are currently in development. Check back soon!
