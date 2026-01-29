@@ -43,7 +43,7 @@ The DynamicShop also has artificial volatility which cause price/stock to change
 
 ### Bazaar
 
-To complement and diversify the economic effects of DynamicShop, we use custom villagers at our Bazaar `/warp bazaar` with custom trades that serve 2 main purposes, easier access to some items via expensive emerald trades, and more importantly, creating locked ratios between several different basic material values. 
+To complement and diversify the economic effects of DynamicShop, we use custom villagers at our Bazaar `/warp bazaar` with custom trades that serve 2 main purposes, easier access to some items via expensive emerald trades, and more importantly, creating locked ratios between several different basic material values and adding new options for converting abnormal resources into emeralds. 
 
 ### Jobs and Quests
 
