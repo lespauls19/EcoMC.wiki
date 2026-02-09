@@ -28,6 +28,8 @@ _NOTE: All worlds have a 6,000x6,000 world border._
 
 `Outpost Plot Claim Cost: $50,000`
 
+A comprehensive list of commands of Towny commands can be located on the Towny wiki [here](https://github.com/TownyAdvanced/Towny/wiki/Towny-Commands)
+
 **The Nether** world is like Wild World with configuration and accessibility being the same as Vanilla with the exception of `/fly` being disabled.
 
 **The End** world is like Wild World with configuration and accessibility being the same as Vanilla with the exception of `/fly` being disabled.
