@@ -8,7 +8,9 @@ _NOTE: All worlds have a 6,000x6,000 world border._
 
 **Premium Wild** world is a more difficult expensive variation of Wild world. Premium Wild is pay-to-access with a cost of 25k for a 1 hour access pass and 2k cost per random teleport. Ores are generated at a significantly increased rate in Premium Wild. Difficultly is set to hard. Use of `/sethome` and `/fly` are disabled. `/warp premiumwild`
 
-**Towny** world is the world where grief protected building is facilitated through the Towny plugin. Towny divides the world into 24x24 plots which start out as wilderness where building is disabled and PvP is enabled, however, wilderness plots can be claimed by Towns. Town plots can be configured by town staff and sold to town residents. Travel to Towny world using `/warp towny`. Town costs are as follows:
+**Towny** world is the world where grief protected building is facilitated through the Towny plugin. Towny divides the world into 24x24 plots which start out as wilderness where building is disabled and PvP is enabled, however, wilderness plots can be claimed by Towns. Town plots can be configured by town staff and sold to town residents. Travel to Towny world using `/warp towny`. A comprehensive list of commands of Towny commands can be located on the Towny wiki [here](https://github.com/TownyAdvanced/Towny/wiki/Towny-Commands).
+
+Town costs are as follows:
 
 `Town Creation Cost: $25,000`
 
@@ -27,8 +29,6 @@ _NOTE: All worlds have a 6,000x6,000 world border._
 `Town Plot Claim Cost: $2,000 base cost + 5% per plot already claimed (capped at $10,000 max cost per plot).`
 
 `Outpost Plot Claim Cost: $50,000`
-
-A comprehensive list of commands of Towny commands can be located on the Towny wiki [here](https://github.com/TownyAdvanced/Towny/wiki/Towny-Commands)
 
 **The Nether** world is like Wild World with configuration and accessibility being the same as Vanilla with the exception of `/fly` being disabled.
 
