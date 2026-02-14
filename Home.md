@@ -63,7 +63,7 @@ _NOTE: Buy$ is the price you wish to sell the item for. Sell$ is the price you w
 
 # Vanilla Villagers
 
-On EcoMC, vanilla villager restock cooldown times are increased from default vanilla settings. For Mending, Silk touch, Infinity, Fortune, and Looting enchantment trades, there is a 3 day (real time) restock cooldown and reduced stock. For all other trades, there is a 1 hour restock cooldown.
+On EcoMC, vanilla villager restock cooldown times are increased from default vanilla settings. For Mending, Silk touch, Infinity, Fortune, and Looting enchantment trades, there is a 12 hour (real time) restock cooldown and reduced stock. For all other trades, there is a 1 hour restock cooldown.
 
 # XP Bottling
 
