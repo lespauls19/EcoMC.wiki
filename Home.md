@@ -47,10 +47,23 @@ The DynamicShop also has artificial volatility which cause price/stock to change
 
 To complement and diversify the economic effects of DynamicShop, we use custom villagers at our Bazaar `/warp bazaar` with custom trades that serve 2 main purposes, easier access to some items via expensive emerald trades, and more importantly, creating locked ratios between several different basic material values and adding new options for converting abnormal resources into emeralds. 
 
-### Jobs and Quests
+### EcoRP: Professions, Contracts, and NPCs
 
-_Plugin no longer supported on current version. An improved proprietary replacement is under development._
+EcoRP is our proprietary evolution of the old Jobs and daily Quests model. EcoRP introduces a class-based Professions RP system. Having a Profession give access to different dialogue options from different NPC Contract givers who will interact and offer you Contracts dynamically based on your Profession, Level, and other factors. NPC Contract issuers are scattered throughout the spawn world. If you leave a Profession and decide you want to rejoin it, you will retain half of the total XP you had from the Profession before you previously left it.
 
+**EcoRP Commands**
+
+`/ecorp - View all subcommand usage.`
+
+`/cont - View Contract subcommand usage.`
+`/cont list - View list of all active Contracts.`
+`/cont purge - Purge expired Contracts from list.`
+
+`/prof - View Profession subcommand usage.`
+`/prof join <profession> - View Profession subcommand usage.`
+`/prof leave - View Profession subcommand usage.`
+`/prof stats {username} - View your own or a specified user's Profession stats.`
+`/prof listall - View all available Professions.`
 
 ### Chest Shops and Player Warps
 
