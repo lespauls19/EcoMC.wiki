@@ -56,14 +56,21 @@ EcoRP is our proprietary evolution of the old Jobs and daily Quests model. EcoRP
 `/ecorp - View all subcommand usage.`
 
 `/cont - View Contract subcommand usage.`
+
 `/cont list - View list of all active Contracts.`
+
 `/cont purge - Purge expired Contracts from list.`
 
 `/prof - View Profession subcommand usage.`
+
 `/prof join <profession> - View Profession subcommand usage.`
+
 `/prof leave - View Profession subcommand usage.`
+
 `/prof stats {username} - View your own or a specified user's Profession stats.`
+
 `/prof listall - View all available Professions.`
+
 
 ### Chest Shops and Player Warps
 
