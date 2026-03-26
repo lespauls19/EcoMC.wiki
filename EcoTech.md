@@ -6,7 +6,7 @@ Schematics Tables are the foundation of the EcoTech blueprinting and crafting sy
 <img width="274" height="141" alt="image" src="https://github.com/user-attachments/assets/1de24013-53ab-4997-8d4b-3ff370d0c9da" />
 
 # Scrapping Stations
-Scrapping Stations are an EcoTech utility item which allows the scrapping of EcoTech Machines and Gadgets. Right-Clicking a Scrapping Station will open an anvil inventory where clicking any of the anvil slots with a single Machine/Gadget in your cursor will scrap the item. Scrapping a Machine/Gadget gives a chance to refund some of the recipe ingredients for the Machine/Gadget's recipe. Blueprints can be scrapped for a small amount of refunded xp.
+Scrapping Stations are an EcoTech utility item which allows the scrapping of EcoTech Machines and Gadgets which will yield a semi-random amount of the Tech recipe's ingredients (except the blueprint). Right-Clicking a Scrapping Station will open an anvil inventory where clicking any of the anvil slots with a single Machine/Gadget in your cursor will scrap the item. Scrapping a Machine/Gadget gives a chance to refund some of the recipe ingredients for the Machine/Gadget's recipe. Blueprints can be scrapped for a small amount of refunded xp.
 Scrapping material salvage chances are increased by 1% for every 25 levels of McMMO Salvage skill.
 Microchip scrapping is unlocked at level 500 Salvage skill.
 
