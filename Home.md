@@ -36,16 +36,16 @@ Town costs are as follows:
 
 # Economy
 
-The foundation of our inflation-combatting economy revolves around several complimentary economic features. The centerpiece of these features is our DynamicShop plugin which integrates dynamic supply/demand based pricing and limited stock into the basic material server shops. 
+The foundation of our inflation-combatting economy revolves around several complimentary economic features. The centerpiece of these features is our Dynamic Shop plugin which integrates dynamic supply/demand based pricing and limited stock into the basic material server shops. Dynamic Shop's material backing of the in-game currency is complimented by the trading options and material exchange rates made possible with our server villager Shopkeepers at `/warp bazaar`. On top of these baseline economic options, interactable NPCs scattered throughout the spawn world can be interacted with and will sometimes offer lucrative contracts to eligible profession-employed players with contract rewards like in-game currency and EcoCredits. 
 
 ### Dynamic Shop
 
-The DynamicShop server shops at `/warp shop` is the foundation of our inflation-combatting economy and are limited to basic ores/valuables to establish a dynamic baseline value of the most valuable basic materials (iron, copper, gold, coal, redstone, xp bottle, emerald, diamond) against the server currency. Each shop has a limited reserve quantity available for sale and uses dynamic pricing based on supply and demand.
-The DynamicShop also has artificial volatility which cause price/stock to change semi-randomly every 2 hours.
+The Dynamic Shop server shops at `/warp shop` is the foundation of our inflation-combatting economy and are limited to basic ores/valuables to establish a dynamic baseline value of the most valuable basic materials (iron, copper, gold, coal, redstone, xp bottle, emerald, diamond) against the server currency. Each shop has a limited reserve quantity available for sale and uses dynamic pricing based on supply and demand.
+The Dynamic Shop also has artificial volatility which cause price/stock to change semi-randomly every 2 hours.
 
 ### Bazaar
 
-To complement and diversify the economic effects of DynamicShop, we use custom villagers at our Bazaar `/warp bazaar` with custom trades that serve 2 main purposes, easier access to some items via expensive emerald trades, and more importantly, creating locked ratios between several different basic material values and adding new options for converting abnormal resources into emeralds. 
+To complement and diversify the economic effects of Dynamic Shop, we use custom villagers at our Bazaar `/warp bazaar` with custom trades that serve 2 main purposes, easier access to some items via expensive emerald trades, and more importantly, creating locked ratios between several different basic material values and adding new options for converting abnormal resources into emeralds. 
 
 ### EcoRP: Professions, Contracts, and NPCs
 
@@ -78,6 +78,7 @@ To fuel the player-to-player economy we use Chest Shops in conjunction with Play
 
 To make a chest shop, simply place a sign above or on the chest you wish to use as a shop and use the following format:
 ![image](https://github.com/lespauls19/EcoMC/blob/main/Chestshop.png?raw=true)
+Use the `/iteminfo` command to view/generate custom IDs for selling custom items in chest shops.
 
 _NOTE: Buy$ is the price you wish to sell the item for. Sell$ is the price you will buy the item for. Shops can be buy only, sell only, or buy and sell._
 
