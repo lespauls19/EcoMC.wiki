@@ -1,4 +1,7 @@
-Welcome to the official EcoMC wiki! EcoMC is here to offer a unique engaging one-of-a-kind modern economy Towny/Survival experience with plugins and features you will find nowhere else alongside a friendly community and professional staff team. 
+Welcome to the official EcoMC wiki! EcoMC is here to offer a unique engaging one-of-a-kind modern economy Towny/Survival experience with plugins and features you will find nowhere else alongside a friendly community and professional staff team.
+
+**Server IP: play.ecomc.us**
+**Discord: https://discord.gg/8tB9uKJpmQ**
 
 # Worlds
 
