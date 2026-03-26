@@ -78,6 +78,7 @@ To fuel the player-to-player economy we use Chest Shops in conjunction with Play
 
 To make a chest shop, simply place a sign above or on the chest you wish to use as a shop and use the following format:
 ![image](https://github.com/lespauls19/EcoMC/blob/main/Chestshop.png?raw=true)
+
 Use the `/iteminfo` command to view/generate custom IDs for selling custom items in chest shops.
 
 _NOTE: Buy$ is the price you wish to sell the item for. Sell$ is the price you will buy the item for. Shops can be buy only, sell only, or buy and sell._
@@ -112,25 +113,28 @@ The full list of EcoMC rules can be found [here](https://github.com/lespauls19/E
 # Cases and Keys (Crates)
 
 On EcoMC one of the primary methods of acquiring rare or OP items is from the implementation of Cases and Keys. There are several different Case Collections which have 4 tiers of prizes: Common, Uncommon, Rare, and Mythic tier. Each Case Collection can only be opened by its respective Key. There are several different ways to acquire Keys including:
-* Random Key drops from activities such as breaking blocks, killing mobs, and shearing.
-* Purchasing keys in limited amounts for $50,000/key.
-* Buying keys with EcoCredits.
+* Random Key drops from activities such as breaking blocks, killing mobs, fishing, and shearing.
+* Player-to-player commerce.
+* Purchasing keys in limited amounts for $50,000/key at `/warp cases`.
+* Buying keys with EcoCredits at `/warp ECStore`.
 
 Open or preview cases at `/warp cases`. You can also `/cr preview <case collection>` to preview cases.
 
 # Key Drop
 
-On EcoMC, Case Keys can randomly drop while doing many different activities such as breaking blocks, killing mobs, and shearing mooshrooms. Key Drop chances can also be increased with in-game attainable perks. Mining, Digging, and Attacking McMMO activated abilities also increase drop chances for block breaks and mob kills respectively. Fortune and Looting enchantments on tools also increase drop chances for block breaks and mob kills respectively.
+On EcoMC, Case Keys can randomly drop while engaging in many different activities such as breaking blocks, killing mobs, fishing, and shearing mooshrooms. Key Drop chances can also be increased with in-game attainable perks. Mining, Digging, and Attacking McMMO activated abilities also increase drop chances for block breaks and mob kills respectively. Fortune, Looting, and Luck of the sea enchantments on tools also increase drop chances for block breaks, mob kills, and fishing respectively.
 
 # EcoCredits/Donor System
 
 On EcoMC, we have a unique, non-P2W donor reward system that focuses on giving non-donors the means to access any perks that someone could access from donating. This system is centered around EcoCredits, our in-game donor credit currency. EcoCredits have a 1:1 ratio to USD. EcoCredits can be acquired via donation to the server on our official [webstore](https://ecomc.craftingstore.net/category/430640). EcoCredits can also be acquired in several different ways without server donation such as:
 * Daily voting rewards.
-* Jobs Quests.
+* EcoRP Contracts.
+* Player-to-player commerce.
 * Monthly top voter event.
 * Monthly top donor event.
 * The Looter Case.
 * `/warp freecredit`
+* With in-game currency at `/warp EcoCredits`.
 
 EcoCredits can be spent to buy donor ranks or special perks at `/warp ecstore`, or paid/gifted/traded between other players like normal in-game currency.
 
@@ -164,7 +168,7 @@ On EcoMC, crafting templates has an XP cost of 500 xp.
 
 # Pickup Filter
 
-Ever wish you could be more selective about which types of ground items you pickup? Well Pickup Filter brings that wish to life! Pickup Filter allows you blacklist or whitelist the picking up of different material types. You can only use whitelist mode or blacklist mode at one time. Using blacklist mode will block the pickup of all ground items on your material blacklist. Using whitelist mode will block the pickup of all ground items NOT on your material whitelist.
+Ever wish you could be more selective about which types of ground items you pickup? Well Pickup Filter brings that wish to life! Pickup Filter allows you blacklist or whitelist the picking up of different material types. You can only use whitelist mode or blacklist mode at one time. Using blacklist mode will block the pickup of all ground items on your material blacklist. Using whitelist mode will block the pickup of all ground items NOT on your material whitelist. 
 
 `/pf blacklist` - Enables blacklist mode.
 
@@ -173,6 +177,8 @@ Ever wish you could be more selective about which types of ground items you pick
 `/pf [whitelist|blacklist] [add|remove] <material>` - Adds or removes the specified material from your whitelist or blacklist.
 
 `/pf list [whitelist|blacklist]` - Lists materials on your whitelist or blacklist
+
+The `all:` variable can be used to mass select material types based on the specified character sequence. For example: `/pf whitelist add all:Ore` would add all materials containing the text "Ore" to the whitelist.
 
 # Player Warps
 
