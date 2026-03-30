@@ -2,7 +2,7 @@ Welcome to the official EcoMC wiki! EcoMC is here to offer a unique engaging one
 
 **Server IP:** play.ecomc.us
 
-**Discord:** https://discord.gg/8tB9uKJpmQ
+**Discord:** http://disc.ecomc.us/
 
 # Worlds
 
