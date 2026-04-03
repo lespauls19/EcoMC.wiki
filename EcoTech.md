@@ -164,9 +164,10 @@ Here are some hints for using extractors:
 # Fuel Rods
 Fuel Rods are custom items used to fuel some EcoTech machines.
 
-***Fuel Rod Recipe:***
+***Fuel Rod Recipes:***
 
-![image](https://github.com/lespauls19/EcoMC/assets/1322056/498b2175-cb6d-43ac-9423-5d76788e11cd)
+<img width="342" height="143" alt="image" src="https://github.com/user-attachments/assets/d0aba7f7-0a21-4ca8-b4ce-3c97cc8ae06a" />
+<img width="338" height="140" alt="image" src="https://github.com/user-attachments/assets/0d15753d-49ec-4b98-b8b0-2bae1d56ab8c" />
 
 This recipe is shapeless.
 
