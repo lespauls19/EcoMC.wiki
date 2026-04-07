@@ -124,6 +124,8 @@ On EcoMC one of the primary methods of acquiring rare or OP items is from the im
 
 Open or preview cases at `/warp cases`. You can also `/cr preview <case collection>` to preview cases.
 
+Spectate other player's opening crates using `/cr spec <name>`
+
 # Key Drop
 
 On EcoMC, Case Keys can randomly drop while engaging in many different activities such as breaking blocks, killing mobs, fishing, and shearing mooshrooms. Key Drop chances can also be increased with in-game attainable perks. Mining, Digging, and Attacking McMMO activated abilities also increase drop chances for block breaks and mob kills respectively. Fortune, Looting, and Luck of the sea enchantments on tools also increase drop chances for block breaks, mob kills, and fishing respectively.
