@@ -86,9 +86,9 @@ To make a chest shop, simply place a sign above or on the chest you wish to use 
 Use the `/iteminfo` command to view/generate custom IDs for selling custom items in chest shops.
 
 Chest Shop owners can distribute profit shares to target players based on 3 different setting flags: `_global_,_item_,_shop_`
-* Settings applied to the _global_ setting flag enforce profit sharing settings to all the owner's shops.
-* Settings applied to the _item_ setting flag enforce profit sharing settings to all the owner's shops of the specified ItemID `/iteminfo`,
-* Settings applied to the _shop_ setting flag enforce profit sharing settings to only an individual shop at the specified location
+* Settings applied to the `_global_` setting flag enforce profit sharing settings to all the owner's shops.
+* Settings applied to the `_item_` setting flag enforce profit sharing settings to all the owner's shops of the specified ItemID `/iteminfo`,
+* Settings applied to the `_shop_` setting flag enforce profit sharing settings to only an individual shop at the specified location
 * The priority of the settings is as follows: _shop_ settings override _item_ settings which override _global_ settings.
 
 Command Usage: 
