@@ -92,10 +92,10 @@ Chest Shop owners can distribute profit shares to target players based on 3 diff
 * The priority of the settings is as follows: _shop_ settings override _item_ settings which override _global_ settings.
 
 Command Usage: 
-`/ps info [_global_|_item_|_shop_|all|myshares]  -  View profit sharing info for the specified setting flag, view all flag settings, or view your shares from other players`
-`/ps set _global_ <target-shareholder>  -  Set global profit sharing settings or settings for the specific shop you're looking at`
-`/ps set _item_ <target-shareholder> <ItemID>  -  Set profit sharing settings for the specified ItemID`
-`/ps set _shop_ <target-shareholder>  -  Set profit sharing settings for the specific shop you're looking at`
+* `/ps info [_global_|_item_|_shop_|all|myshares]  -  View profit sharing info for the specified setting flag, view all flag settings, or view your shares from other players`
+* `/ps set _global_ <target-shareholder>  -  Set global profit sharing settings or settings for the specific shop you're looking at`
+* `/ps set _item_ <target-shareholder> <ItemID>  -  Set profit sharing settings for the specified ItemID`
+* `/ps set _shop_ <target-shareholder>  -  Set profit sharing settings for the specific shop you're looking at`
 
 _NOTE: Buy$ is the price you wish to sell the item for. Sell$ is the price you will buy the item for. Shops can be buy only, sell only, or buy and sell._
 
