@@ -222,7 +222,7 @@ Remote Switches are an EcoTech Gadget which allows remote control of powerable r
 
 # Auto Turrets
 
-Auto Turrets are a placeable EcoTech gadget that will auto target the nearest Enemy mobs within range with a volley of its turret projectile type approximately every 2-3 seconds. Auto Turrets are Signal Booster compatible and can be boosted up to 3 times. Auto Turrets come in 3 range tiers: Short-range (20 blocks), Medium-range (40 blocks), and Long-range (60 blocks). Auto Turrets currently have 2 available projectile types: Standard arrows, and Spectral arrows, the latter of which is slightly rarer, has increased projectile speed, and does increased damage.
+Auto Turrets are a placeable EcoTech gadget that will auto target the nearest Enemy mobs within range with a volley of its turret projectile type approximately every 2-3 seconds. Auto Turrets are Signal Booster compatible and can be boosted up to 3 times. Auto Turrets come in 3 range tiers: Short-range (20 blocks), Medium-range (40 blocks), and Long-range (60 blocks). Auto Turrets currently have 3 projectile types; Standard arrows, and Spectral arrows. Spectral arrow Turrets are slightly rarer than standard arrow Turrets, have increased projectile speed, and do slightly increased damage. The rarest and deadliest tier of Turret is the grenade potion Turret which does a large amount of area-of-effect damage based on the range tier.
 
 # Equipment Monitors
 
