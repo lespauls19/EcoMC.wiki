@@ -115,7 +115,7 @@ On EcoMC, one of the foundational anchors to the economy is XP bottles. This is 
 
 `/bottle get [X|max]` - Bottles X number of standard XP bottles or the maximum number of bottles you can bottle.
 
-`/bottle store [xpamt|levelsamtL|max]` - Bottles 1 custom XP bottle with the specified XP point amount, the specified amount of levels, or the maximum number amount of XP you can store.
+`/bottle store [xp-amount|max] [bottle-amount|max]` - Bottles 1 custom XP bottle with the specified XP point amount, the specified amount of levels, or the maximum number amount of XP you can store.
 
 
 # McMMo
