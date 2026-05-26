@@ -49,7 +49,7 @@ The Dynamic Shop also has artificial volatility which cause price/stock to chang
 
 ### Bazaar
 
-To complement and diversify the economic effects of Dynamic Shop, we use custom villagers at our Bazaar `/warp bazaar` with custom trades that serve 2 main purposes, easier access to some items via expensive emerald trades, and more importantly, creating locked ratios between several different basic material values and adding new options for converting abnormal resources into emeralds. 
+To complement and diversify the economic effects of Dynamic Shop, we use custom villagers at our Bazaar `/warp bazaar` with custom trades that serve 2 main purposes, easier access to some items via expensive emerald trades, and more importantly, creating locked ratios between several different basic material values and adding new options for converting abnormal resources into emeralds. Bazaar vendors have limited stock which is semi-randomly restocked every 30 minutes.
 
 ### EcoRP: Professions, Contracts, and NPCs
 
