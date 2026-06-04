@@ -47,6 +47,17 @@ The foundation of our inflation-combatting economy revolves around several compl
 The Dynamic Shop server shops at `/warp shop` is the foundation of our inflation-combatting economy and are limited to basic ores/valuables to establish a dynamic baseline value of the most valuable basic materials (iron, copper, gold, coal, redstone, xp bottle, emerald, diamond) against the server currency. Each shop has a limited reserve quantity available for sale and uses dynamic pricing based on supply and demand.
 The Dynamic Shop also has artificial volatility which cause price/stock to change semi-randomly every 2 hours.
 
+**Dynamic Shop Analytics Tool**
+
+Dynamic Shop has an external analytics tool which can be downloaded [here](https://discord.com/channels/821161606305546241/1448121352463716412).
+
+The process of exporting data from the server to the tool application is quite simple:
+
+1. Use the in-game command `/historydata [ all | <materialName> | <materialName1>,<materialName2>,<materialName3> ]` to copy the data to clipboard.
+2. Open the DynamicShopAnalyticsTool Jar application which will open the analytics tool command prompt.
+3. Click the Paste button and select Price or Stock from the dropdown bar.
+4. Click Enter Button.
+
 ### Bazaar
 
 To complement and diversify the economic effects of Dynamic Shop, we use custom villagers at our Bazaar `/warp bazaar` with custom trades that serve 2 main purposes, easier access to some items via expensive emerald trades, and more importantly, creating locked ratios between several different basic material values and adding new options for converting abnormal resources into emeralds. Bazaar vendors have limited stock which is semi-randomly restocked every 30 minutes.
