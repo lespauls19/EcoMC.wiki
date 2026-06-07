@@ -51,7 +51,7 @@ The Dynamic Shop also has artificial volatility which cause price/stock to chang
 
 Dynamic Shop has an external analytics tool which can be downloaded [here](https://discord.com/channels/821161606305546241/1448121352463716412).
 
-*Note* Must have Java Runtime Environment/Java Developer Kit installed to run the application.
+*Note* Must have [Java Runtime Environment/Java Developer Kit](https://www.oracle.com/java/technologies/downloads/#jdk26-windows) installed to run the application.
 
 The process of exporting data from the server to the tool application is quite simple:
 
