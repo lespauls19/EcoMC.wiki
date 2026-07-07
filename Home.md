@@ -55,7 +55,7 @@ Dynamic Shop has an external analytics tool which can be downloaded [here](https
 
 The process of exporting data from the server to the tool application is quite simple:
 
-1. Use the in-game command `/historydata [ all | <materialName> | <materialName1>,<materialName2>,<materialName3> ]` to copy the data to clipboard.
+1. Use the in-game command `/historydata <data period in (1-21) days>` to copy the data to clipboard.
 2. Open the DynamicShopAnalyticsTool Jar application which will open the analytics tool command prompt.
 3. Click the Paste button and select Price or Stock from the dropdown bar.
 4. Click Enter Button.
