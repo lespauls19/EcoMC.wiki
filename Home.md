@@ -237,6 +237,10 @@ On EcoMC, you can create your own Player Warps for easier public access to shops
 
 `/pwarp desc <name> <description>` - Change the pwarp description in the GUI display. 
 
+`/pwarp vault` - View your upkeep vault balance.
+
+`/pwarp vault <add/remove> <amount>` - Deposit and withdraw to and from your upkeep vault balance. 
+
 # EcoTreasure
 
 EcoTreasure is a plugin that randomly spawns loot chests in Wild world and broadcasts the approximate location to the server. Treasure Chests can contain many different types of loot such as rare materials, templates, gapples, enchanted gear, spawners, and more.
