@@ -153,6 +153,8 @@ Open or preview cases at `/warp cases`. You can also `/cr preview <case collecti
 
 Spectate other player's opening crates using `/cr spec <name>`
 
+Modify animation speed settings using `/cr speed <1-10>`. Default speed is 5. Higher number = longer animation.
+
 # Key Drop
 
 On EcoMC, Case Keys can randomly drop while engaging in many different activities such as breaking blocks, killing mobs, fishing, and shearing mooshrooms. Key Drop chances can also be increased with in-game attainable perks. Mining, Digging, and Attacking McMMO activated abilities also increase drop chances for block breaks and mob kills respectively. Fortune, Looting, and Luck of the sea enchantments on tools also increase drop chances for block breaks, mob kills, and fishing respectively.
