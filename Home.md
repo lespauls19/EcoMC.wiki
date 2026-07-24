@@ -153,7 +153,7 @@ Open or preview cases at `/warp cases`. You can also `/cr preview <case collecti
 
 Spectate other player's opening crates using `/cr spec <name>`
 
-Modify animation speed settings using `/cr speed <1-10>`. Default speed is 5. Higher number = longer animation.
+Modify animation speed settings using `/cr speed <1-10>`. Default speed is 5. Higher number = fastest animation.
 
 # Key Drop
 
